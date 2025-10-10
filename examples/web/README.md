@@ -11,3 +11,5 @@ npm run web:example
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result. You should observe some logs showing swap details of a 0x transaction.
+
+<!-- Auto-update: 2025-10-10T17:11:10.818253 -->
